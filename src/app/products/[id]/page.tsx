@@ -1,5 +1,5 @@
-import ProductIntreaction from "@/components/ProductIntraction";
-import { ProductType } from "@/types";
+import ProductIntreaction from "@/src/components/ProductIntraction";
+import { ProductType } from "../../../types";
 import Image from "next/image";
 import { title } from "process";
 import {  size } from "zod";

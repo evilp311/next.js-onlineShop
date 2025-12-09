@@ -1,4 +1,4 @@
-import ProductList from "@/components/ProductLists";
+import ProductList from "@/src/components/ProductLists";
 
 
 const ProductsPage  =async ({
