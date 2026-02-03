@@ -35,7 +35,6 @@ export const generateMetadata= async ({params}:{params:{id:string}})=>{
 export const ProductPage=async ({searchParams}:{searchParams:Promise<{color:string; size:string}>}  ) => {
 
     const {size,color}= await searchParams;
-
     const selectedSize=(size || product.sizes[0] as string);
     const selectedColor=(color || product.colors[0] as string );
     return (
